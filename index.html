@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Larabee Chiropractic & Rehab in Ahoskie, North Carolina. Learn about the practice and contact the clinic." />
+  <title>Larabee Chiropractic &amp; Rehab | Ahoskie, NC</title>
+  <meta name="theme-color" content="#163b59">
+  <style>
+    :root{--navy:#163b59;--blue:#286b91;--sky:#eaf4f8;--ink:#20313e;--muted:#637482;--white:#fff;--line:#dce7ed;--accent:#72b7c8}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit} .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-weight:800;color:var(--navy);letter-spacing:.02em;text-decoration:none;font-size:1.02rem}.brand span{display:block;font-size:.7rem;color:var(--muted);font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+    nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;color:#415665;font-size:.92rem;font-weight:600}nav a:hover{color:var(--blue)}
+    .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:12px 19px;border-radius:7px;font-weight:700;border:0;cursor:pointer}.btn:hover{background:var(--navy)}
+    .hero{background:linear-gradient(120deg,#edf6fa 0%,#f8fbfc 58%,#e2f0f4 100%);padding:78px 0 72px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.eyebrow{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(2.5rem,5vw,4.25rem);line-height:1.08;color:var(--navy);margin:13px 0 18px;letter-spacing:-.04em}.hero p{font-size:1.12rem;color:#506575;max-width:580px;margin:0 0 26px}
+    .hero-art{min-height:330px;border-radius:22px;background:linear-gradient(145deg,#c9e3ec,#edf7fa);display:grid;place-items:center;position:relative;padding:24px}
+    .art-card{width:min(330px,100%);background:#fff;border-radius:18px;padding:30px;box-shadow:0 18px 45px #24485a20;text-align:center}.art-icon{width:88px;height:88px;margin:0 auto 18px;border-radius:50%;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:2.5rem}.art-card strong{display:block;color:var(--navy);font-size:1.2rem}.art-card small{color:var(--muted)}
+    section{padding:70px 0}.section-head{max-width:650px;margin-bottom:32px}.section-head h2{color:var(--navy);font-size:2rem;line-height:1.2;margin:8px 0 10px}.section-head p{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}.info-panel{background:var(--sky);border-radius:14px;padding:28px}.info-panel h3{margin:0 0 8px;color:var(--navy)}.info-panel p{margin:0;color:#526977}
+    .services{background:#f7fafb}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px}.service .symbol{font-size:1.6rem;color:var(--blue)}.service h3{color:var(--navy);margin:12px 0 7px;font-size:1.08rem}.service p{color:var(--muted);font-size:.94rem;margin:0}
+    .owner{display:flex;gap:24px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:26px;border-radius:14px}.portrait{width:124px;height:124px;flex:0 0 124px;border-radius:18px;object-fit:cover;display:block;box-shadow:0 8px 22px #163b591c}.owner h3{margin:0;color:var(--navy);font-size:1.25rem}.role{color:var(--blue);font-weight:700;font-size:.88rem}.owner p{color:var(--muted);margin:9px 0 0}
+    .notice{background:#fff8e8;border:1px solid #f0dfb4;color:#69552a;padding:12px 15px;border-radius:8px;font-size:.88rem;margin:20px 0 0}
+    .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}.team-card{overflow:hidden;box-shadow:0 10px 28px #163b5909;transition:transform .2s,box-shadow .2s}.team-card:hover{transform:translateY(-4px);box-shadow:0 15px 32px #163b5918}.team-card h3{font-size:1.02rem}.owner{box-shadow:0 12px 30px #163b590a}.team-card .tag{display:inline-block;margin-top:10px;padding:4px 8px;border-radius:20px;background:#edf6fa;color:#286b91;font-size:.72rem;font-weight:700}.team-card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}.team-card .portrait{width:100%;height:190px;flex-basis:auto;object-fit:cover;border-radius:10px;margin-bottom:15px}.team-card h3{font-size:1rem;color:var(--navy);margin:0}.team-card p{font-size:.88rem;color:var(--muted);margin:4px 0 0}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2,.contact .eyebrow{color:#fff}.contact .section-head p{color:#d5e4eb}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:12px;padding:24px}.contact-card h3{margin-top:0}.contact-card p{color:#e0edf2}.contact-card a{color:#fff}.contact-form{display:grid;gap:12px}.contact-form label{font-size:.88rem;font-weight:700}.contact-form input,.contact-form textarea{width:100%;padding:12px;border-radius:7px;border:1px solid #d5e1e7;font:inherit}.contact-form textarea{min-height:100px;resize:vertical}.form-note{font-size:.8rem;color:#d5e4eb;margin:0}
+    footer{background:#102d43;color:#c8d7df;padding:22px 0;font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:760px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:55px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:250px}.service-grid{grid-template-columns:1fr}.team-grid{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+    @media(max-width:460px){nav{gap:13px}nav a{font-size:.83rem}.team-grid{grid-template-columns:1fr}.owner{flex-direction:column}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">LARABEE CHIROPRACTIC &amp; REHAB<span>Ahoskie, North Carolina</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#services">Care</a><a href="#team">Our Team</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Chiropractic &amp; rehabilitation</div>
+        <h1>Move with more comfort and confidence.</h1>
+        <p>Welcome to Larabee Chiropractic &amp; Rehab. Find practice information and contact the Ahoskie clinic to ask about care and appointment availability.</p>
+        <a class="btn" href="#contact">Contact the Clinic</a>
+      </div>
+      <div class="hero-art" aria-label="Wellness-themed illustration">
+        <div class="art-card"><div class="art-icon">✚</div><strong>Your wellbeing matters.</strong><small>Care information and clinic contact</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">About the practice</div><h2>Larabee Chiropractic &amp; Rehab</h2><p>Chiropractic and rehabilitation services in Ahoskie, North Carolina.</p></div>
+      <div class="about-grid">
+        <div><p>Larabee Chiropractic &amp; Rehab is a chiropractic and rehabilitation practice serving the Ahoskie community. We welcome enquiries about our practice and appointment availability.</p><p>Contact our office for information about services, appointments and patient support.</p></div>
+        <div class="info-panel"><h3>Practice location</h3><p>205 Academy St S<br>Ahoskie, NC 27910-3241<br>United States</p><p style="margin-top:14px"><a href="https://www.google.com/maps/search/?api=1&query=205+Academy+St+S%2C+Ahoskie%2C+NC+27910" target="_blank" rel="noopener">View location on Google Maps ↗</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Care information</div><h2>Chiropractic and rehabilitation</h2><p>Explore our care areas and contact the clinic to discuss your needs.</p></div>
+      <div class="service-grid">
+        <article class="service"><div class="symbol">◎</div><h3>Chiropractic care</h3><p>Ask the clinic about its chiropractic services, care approach and consultation process.</p></article>
+        <article class="service"><div class="symbol">↗</div><h3>Rehabilitation</h3><p>Ask about rehabilitation services, treatment options and any recommended care plan.</p></article>
+        <article class="service"><div class="symbol">♡</div><h3>Patient support</h3><p>Contact the office with questions about appointments, clinic information and next steps.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">People at the practice</div><h2>Meet the team</h2><p>Meet the people and professional roles connected with our practice.</p></div>
+      <article class="owner">
+        <img class="portrait" src="images/owner-placeholder.jpg" alt="Representative professional portrait">
+        <div><h3>Everett W. Larabee</h3><div class="role">Owner</div><p>Everett W. Larabee leads Larabee Chiropractic &amp; Rehab and is associated with the practice’s chiropractic care.</p><p><strong>Email:</strong> <a href="mailto:everett@larabeechiropractic.com">everett@larabeechiropractic.com</a></p></div>
+      </article>
+      <p class="notice">Team portraits are representative images.</p>
+      <div class="team-grid">
+        <article class="team-card"><img class="portrait" src="images/staff-01.jpg" alt="Representative team portrait"><h3>Office Administrator</h3><p>Administrative Support</p></article>
+        <article class="team-card"><img class="portrait" src="images/staff-02.jpg" alt="Representative team portrait"><h3>Rehabilitation Assistant</h3><p>Rehabilitation Support</p></article>
+        <article class="team-card"><img class="portrait" src="images/staff-03.jpg" alt="Representative team portrait"><h3>Patient Care Coordinator</h3><p>Patient Services</p></article>
+        <article class="team-card"><img class="portrait" src="images/staff-04.jpg" alt="Representative team portrait"><h3>Clinic Manager</h3><p>Practice Operations</p></article>
+        <article class="team-card"><img class="portrait" src="images/staff-05.jpg" alt="Representative team portrait"><h3>Medical Records Administrator</h3><p>Records Administration</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact the clinic</h2><p>Call or email our office for practice information and appointment enquiries.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Visit the practice</h3><p><strong>Larabee Chiropractic &amp; Rehab</strong><br>205 Academy St S<br>Ahoskie, NC 27910-3241<br>United States</p><p><strong>Telephone:</strong> <a href="tel:+17184045257">718-404-5257</a></p><p><strong>Website:</strong> <a href="https://larabeechiropractic.com" target="_blank" rel="noopener">larabeechiropractic.com</a></p><p><strong>Owner email:</strong> <a href="mailto:everett@larabeechiropractic.com">everett@larabeechiropractic.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=205+Academy+St+S%2C+Ahoskie%2C+NC+27910" target="_blank" rel="noopener">Get directions ↗</a></p></div>
+        <div class="contact-card"><h3>Send an enquiry</h3><form class="contact-form" id="enquiry"><div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div><div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div><div><label for="message">How can we help?</label><textarea id="message" name="message" required></textarea></div><button class="btn" type="submit">Prepare Email</button><p class="form-note">This demo form opens your email app. It does not transmit or store information on this website. Do not include medical or other sensitive information.</p></form></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Larabee Chiropractic &amp; Rehab</span><span>Chiropractic &amp; rehabilitation care in Ahoskie, North Carolina.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('enquiry').addEventListener('submit', function(e){
+    e.preventDefault();
+    const data = new FormData(this);
+    const subject = encodeURIComponent('Website enquiry — Larabee Chiropractic & Rehab');
+    const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\nMessage:\n${data.get('message')}`);
+    const recipient = 'everett@larabeechiropractic.com';
+    window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+  });
+</script>
+</body>
+</html>
